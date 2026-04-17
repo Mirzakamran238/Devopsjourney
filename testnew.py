@@ -1,1 +1,1 @@
-echo "DevOps is nothing without Linux"
+echo "DevOps is nothing without Linux and you should learn linux"
